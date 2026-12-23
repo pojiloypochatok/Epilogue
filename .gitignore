@@ -1,0 +1,14 @@
+# Go build outputs
+/log-explorer
+/log-explorer.exe
+/build/
+/dist/
+
+# Local indexes and logs
+/.log-index-cache/
+*.log
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
