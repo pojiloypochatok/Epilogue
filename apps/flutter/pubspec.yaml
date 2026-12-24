@@ -1,0 +1,19 @@
+name: logfinder
+description: Desktop log explorer backed by the LogFinder Go core.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  lucide_icons_flutter: ^4.0.5
+  material_ui: ^1.1.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

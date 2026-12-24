@@ -46,6 +46,9 @@ func Connect(ctx context.Context, address string, config *ssh.ClientConfig) (*So
 }
 
 func (s *Source) Close() error {
-	s.closeOnce.Do(func() { s.closeErr = errors.Join(s.client.Close(), s.connection.Close()) })
+	s.closeOnce.Do(func() {
+		s.closeErr = s.connection.Close()
+		_ = s.client.Wait()
+	})
 	return s.closeErr
 }
